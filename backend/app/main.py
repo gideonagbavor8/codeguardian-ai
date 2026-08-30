@@ -17,6 +17,8 @@ from app.database import engine
 from app.models import Base
 from app.routers import auth, dashboard, reports, scans
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 # Set AUTO_CREATE_SCHEMA=false to disable the startup schema bootstrap.
